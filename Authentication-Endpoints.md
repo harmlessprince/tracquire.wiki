@@ -76,13 +76,6 @@
 * Header
  'Authorization': 'Bearer token'
 * Response
-
-## Forgot Password
-***
-* Endpoint: 'auth/forgot-password'
-* Method: GET
-* Body:
-* Response
 ```
 {
     "status": "success",
@@ -92,6 +85,14 @@
     "message": "200"
 }
 ```
+
+## Forgot Password
+***
+* Endpoint: 'auth/forgot-password'
+* Method: GET
+* Body:
+* Response
+
 
 ## Reset Password
 ***
