@@ -118,3 +118,10 @@
 }
 ```
 * Response
+```
+{
+    "status": "success",
+    "data": [],
+    "message": "Success!!, Password has been updated."
+}
+```
