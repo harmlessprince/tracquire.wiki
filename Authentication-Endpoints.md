@@ -91,12 +91,30 @@
 * Endpoint: 'auth/forgot-password'
 * Method: GET
 * Body:
+```
+{
+    "email" : "johndoe@gmail.com"
+}
+```
 * Response
-
+```
+{
+    "status": "success",
+    "data": [],
+    "message": "Please check your email address"
+}
+```
 
 ## Reset Password
 ***
 * Endpoint: 'auth/reset-password'
 * Method: GET
 * Body:
+```
+{
+    "token": "HCFlr6",
+    "email": "johndoe@gmail.com",
+    "password": "12345678"
+}
+```
 * Response
