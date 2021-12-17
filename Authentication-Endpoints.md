@@ -36,7 +36,8 @@
     "username": "johndoe",
     "token" : "322085",
     "lat": "",
-    lng: "",
+    "lng": "",
+    "device_name": "",
 }
 ```
 * Response
