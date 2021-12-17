@@ -3,18 +3,18 @@
 * Endpoint: ''
 * Method: GET
 * Body:
-*Response
+* Response
 
 ## Register And Verify OTP
 ***
 * Endpoint: ''
 * Method: GET
 * Body:
-*Response
+* Response
 
 ## Login
 ***
 * Endpoint: ''
 * Method: GET
 * Body:
-*Response
+* Response
