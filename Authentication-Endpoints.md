@@ -74,7 +74,7 @@
 * Method: GET
 * Body:
 * Header
- 'Authorization': 'Bearer token'
+ 'Authorization': 'Bearer {jwt_token}'
 * Response
 ```
 {
